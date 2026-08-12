@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.24.1](https://github.com/googleapis/gapic-generator-php/compare/v1.24.0...v1.24.1) (2026-08-12)
+
+
+### Bug Fixes
+
+* Gracefully handle missing proto/src directories in ProtobufNoCheckInHeaderProcessor ([#855](https://github.com/googleapis/gapic-generator-php/issues/855)) ([1361453](https://github.com/googleapis/gapic-generator-php/commit/13614537036f5372566282a75d455258ab29c45c))
+
 ## [1.24.0](https://github.com/googleapis/gapic-generator-php/compare/v1.23.1...v1.24.0) (2026-07-31)
 
 
